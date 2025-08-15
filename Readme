@@ -1,0 +1,14 @@
+1) Credenciales de windows.
+    - Eliminar los usuarios de git hub.
+
+2) Abrir la carpeta de trabajo
+    - Donde se este desarrollanado el trabajo actualmente.
+    Postdata: si coloco mal el nombre no me califican.
+
+3) Quitar la cuenta de otro usuario donde sale el muñequito
+
+4) Abrir terminal y correr los siguientes dos comandos:
+    git config --global user.name "CarlosGomezB"
+    git config --global user.email "carlosandres.gomezbalanta1524@gmail.com" 
+
+5) Subir siempre los cambios que acabo de ejecutar en la ultima version estable.
