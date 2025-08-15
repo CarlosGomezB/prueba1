@@ -1,3 +1,7 @@
+ESTRUCTURA DE DATOS
+=================== 
+PROCEDIMIENTO PARA CADA JUEVES QUE TENGAMOS LA CLASE
+
 1) Credenciales de windows.
     - Eliminar los usuarios de git hub.
 
@@ -12,3 +16,6 @@
     git config --global user.email "carlosandres.gomezbalanta1524@gmail.com" 
 
 5) Subir siempre los cambios que acabo de ejecutar en la ultima version estable.
+
+6) Culminacion del proceso.
+
